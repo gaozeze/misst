@@ -8,15 +8,15 @@
 <div class="login-title">MISST<span>武汉理工大学</span></div>
 <h1>管理员登录</h1>
 <p>船舶航行态势智能感知与一体化监管研究团队</p>
-<form id="auth" autocomplete="off"><label>管理员密码<input id="password" type="password" maxlength="256" autocomplete="off" required></label>
+<form id="auth" autocomplete="off"><label>管理员密码<input id="password" type="password" autocomplete="off" required></label>
 <button class="action" id="enter">登录</button><div id="error" role="alert"></div></form>
 <a href="../">返回团队首页</a>
 </section>
 <dialog id="change"><form id="reset" autocomplete="off">
 <h1>修改管理员密码</h1>
-<label class="field">新密码<input type="password" id="newpass" autocomplete="new-password" minlength="12" maxlength="128" required></label>
-<label class="field">确认新密码<input type="password" id="repeat" autocomplete="new-password" minlength="12" maxlength="128" required></label>
-<p>至少 12 个字符。修改后，所有电脑都需要使用新密码。</p><div id="notice" role="alert"></div>
+<label class="field">新密码<input type="password" id="newpass" autocomplete="new-password" required></label>
+<label class="field">确认新密码<input type="password" id="repeat" autocomplete="new-password" required></label>
+<p>修改后，所有电脑都需要使用新密码。</p><div id="notice" role="alert"></div>
 <button class="action">确认修改</button><button type="button" id="cancel">取消</button></form></dialog>
 <header><div class="brand">MISST <span>网站管理</span></div>
 <div id="status" role="status"></div>
