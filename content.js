@@ -202,7 +202,10 @@ const content = {
    "leader": 0,
    "participants": [],
    "ongoing": false,
-   "uid": "d02288eeac6f"
+   "uid": "d02288eeac6f",
+   "detail": "长江干线水上突发事件涉及人员搜救和溢油应急处置两类任务。该项目面向长江大保护的管理需求，研究水上搜救及溢油应急能力提升问题。项目由郑元洲老师主持，研究期为 2019 年 3 月至 2021 年 3 月。",
+   "cover": "result-34-04.png",
+   "captionDetail": "相关环境 · 长江航行水域，非事故现场"
   },
   {
    "title": "长江干线武汉辖段连续桥区水域桥群安全间距研究",
@@ -952,5 +955,5 @@ const content = {
    ]
   }
  ],
- "showcaseEdition": 1
+ "showcaseEdition": 2
 };

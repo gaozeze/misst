@@ -93,6 +93,7 @@ function card(item,compact=false){
   '<div class="blurb">'+(item.partner?'<span>'+escapeText(item.partner)+'</span>':'')+
   '<h3>'+escapeText(item.title)+'</h3>'+(compact?'':'<p>'+escapeText(item.body||'')+'</p><span class="read-entry">查看详情</span>')+'</div></a>'
 }
+let selectGroup
 function renderWork(){
  const apps=content.applications
  
@@ -110,6 +111,7 @@ function renderWork(){
   b.onclick=()=>select(i,true);$('.result-tabs').append(b)
  }
  const group=Number(history.state?.group??new URLSearchParams(location.search).get('group'))
+ selectGroup=select
  select([0,1,2].includes(group)?group:0,false)
  document.querySelectorAll('.application').forEach((section,i)=>{
   const item=apps[i]
@@ -178,7 +180,49 @@ function renderDetail(box,p,groups){
   box.append(refs)
  }
 }
-if(document.body.classList.contains('standalone'))showDetail()
+// Each entry keeps a shareable URL. Reuse the loaded records for navigation within the site.
+const fullList=$('main'),listNav=$('nav').onclick
+function visitPage(){
+ const route=new URL(location.href)
+ document.querySelector('.zoom-view')?.close()
+ if(route.pathname.endsWith('/result.html')){
+  const detail=document.createElement('main')
+  detail.className='wrap'
+  document.body.classList.add('standalone')
+  $('main').replaceWith(detail)
+  showDetail()
+ }else{
+  if($('main')!==fullList)$('main').replaceWith(fullList)
+  document.title=content.settings.title
+  document.body.classList.remove('standalone')
+  $('nav').onclick=listNav
+  const tab=route.searchParams.get('tab')||'home'
+  if(tab==='showcase'){
+   const i=Number(route.searchParams.get('group'))
+   selectGroup([1,2].includes(i)?i:0,false)
+  }
+  displayTab(tab)
+  hovered=false;schedule()
+ }
+}
+function navigate(target){
+ if(location.protocol==='file:'){location.href=target;return}
+ history.pushState({},'',target)
+ visitPage()
+ window.scrollTo(0,0)
+}
+if(location.protocol!=='file:'){
+ document.addEventListener('click',event=>{
+  if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return
+  const link=event.target.closest('a[href]')
+  if(!link||link.target||link.hasAttribute('download'))return
+  const path=link.getAttribute('href')
+  if(!/^(result\.html\?id=|index\.html\?tab=|\?tab=showcase)/.test(path))return
+  event.preventDefault();navigate(path)
+ })
+ window.addEventListener('popstate',visitPage)
+}
+if(document.body.classList.contains('standalone'))visitPage()
 function showDetail(){
  const id=new URLSearchParams(location.search).get('id')
  const groups=[
@@ -190,11 +234,10 @@ function showDetail(){
  const [rows,label,tab]=groups.find(([rows])=>rows.some(p=>p.uid===id))||[[],'成果详情','home']
  const item=rows.find(p=>p.uid===id),main=$('main')
  clearTimeout(slideTimer)
- document.removeEventListener('visibilitychange',schedule)
  for(const btn of $('nav').children)btn.setAttribute('aria-pressed',btn.dataset.tab===tab)
  $('nav').onclick=e=>{
   const b=e.target.closest('button')
-  if(b)location.href='index.html?tab='+b.dataset.tab
+  if(b)navigate('index.html?tab='+b.dataset.tab)
  }
  const back='index.html?tab='+tab+(rows===content.applications?'&group='+(item?.section==='试用系统'?2:1):'')
  main.innerHTML='<div class="result-trail"><a href="index.html">首页</a> / <a href="'+back+'">'+label+'</a> / 详情</div>'
