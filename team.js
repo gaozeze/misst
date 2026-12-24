@@ -35,5 +35,6 @@ document.addEventListener('click',async e=>{
 })
 
 function memberURL(index){
-  return 'members/'+content.people[index].slug+'.html'
+  const slug=content.people[index].slug
+  return 'members/'+(typeof cloudPersonURL==='function'?cloudPersonURL(slug):slug+'.html')
 }

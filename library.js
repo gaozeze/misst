@@ -44,7 +44,7 @@ function publicationView(p){
   const numbers=isArticle?statistics(p,metric||{},provider):''
   return `<article class="publication" lang="${p.lang}"><div class="citation">
     <div class="source">${p.year}　${escapeText(p.journal)}${p.kind!=='论文'?'　·　'+p.kind:''}</div>
-    <h3>${escapeText(p.title)}</h3><p>${authorNames(p)}</p>
+    <h3>${resultLink(p)}</h3><p>${authorNames(p)}</p>
     <div class="outlets">${link}${p.publisher&&p.url.startsWith('https://doi.org/')?external(p.url,'DOI'):''}${isArticle&&!isCnkI?external(lookup,provider+' 检索'):''}</div>
     </div>${numbers}
     </article>`
@@ -56,7 +56,7 @@ function patentView(p){
     external('https://epub.cnipa.gov.cn/','国家知识产权局检索入口')
   return `<article class="patent">
     <div class="source">${p.no}　·　${p.status}${p.number&&!us?'　·　'+p.number:''}</div>
-    <h3>${escapeText(p.title)}</h3>
+    <h3>${resultLink(p)}</h3>
     ${p.authors?'<p>发明人　'+authorNames(p)+'</p><p>专利权人　'+p.unit+'</p>':''}
     <div class="outlets">${p.number?external('https://patents.google.com/patent/'+p.number+'/'+(us?'en':'zh'),'Google Patents '+(p.number.endsWith('A')?'申请公开页':'专利详情')):''}
     ${!us?'<button class="copy-id" data-id="'+no+'">复制申请号</button>':''}${entry}</div>
@@ -101,4 +101,14 @@ function setupLibrary(){
   $('#who').onchange=filter
   $('#paper-search').oninput=filter
   filter()
+}
+
+function siteImage(file,prefix=''){
+ return file.startsWith('web-')?'https://whut-misst.ruddyreed128.chatgpt.site/images/'+file:prefix+'assets/'+file
+}
+function detailURL(uid){
+ return (document.body.dataset.person===undefined?'':'../')+'result.html?id='+encodeURIComponent(uid)
+}
+function resultLink(item){
+ return '<a class="result-title" href="'+detailURL(item.uid)+'">'+escapeText(item.title)+'</a>'
 }

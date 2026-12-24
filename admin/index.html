@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' https://whut-misst.ruddyreed128.chatgpt.site; connect-src https://whut-misst.ruddyreed128.chatgpt.site; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>MISST 网站管理</title><link rel="stylesheet" href="editor.css?v=bad08e91ae57"></head>
+<body class="locked">
+<section id="login">
+<div class="login-title">MISST<span>武汉理工大学</span></div>
+<h1>管理员登录</h1>
+<p>船舶航行态势智能感知与一体化监管研究团队</p>
+<form id="auth" autocomplete="off"><label>管理员密码<input id="password" type="password" maxlength="256" autocomplete="off" required></label>
+<button class="action" id="enter">登录</button><div id="error" role="alert"></div></form>
+<a href="../">返回团队首页</a>
+</section>
+<dialog id="change"><form id="reset" autocomplete="off">
+<h1>修改管理员密码</h1>
+<label class="field">新密码<input type="password" id="newpass" autocomplete="new-password" minlength="12" maxlength="128" required></label>
+<label class="field">确认新密码<input type="password" id="repeat" autocomplete="new-password" minlength="12" maxlength="128" required></label>
+<p>至少 12 个字符。修改后，所有电脑都需要使用新密码。</p><div id="notice" role="alert"></div>
+<button class="action">确认修改</button><button type="button" id="cancel">取消</button></form></dialog>
+<header><div class="brand">MISST <span>网站管理</span></div>
+<div id="status" role="status"></div>
+<a id="online" href="../" target="_blank" rel="noopener">查看官网</a>
+<button id="retry" hidden>重新发布</button>
+<button id="modify">修改密码</button><button id="logout">退出</button>
+<button id="save" disabled>保存并发布</button></header>
+<main>
+<nav id="categories"></nav>
+<aside><div class="tools"><input type="search" id="find" placeholder="搜索本栏内容" aria-label="搜索本栏内容"><button id="add">新增</button></div><div id="list"></div></aside>
+<article><div id="heading"></div><div id="form"></div></article>
+</main><script src="access.js?v=bcaf97fe07f7"></script><script src="editor.js?v=a7f2cc659347"></script></body></html>

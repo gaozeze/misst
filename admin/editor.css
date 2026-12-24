@@ -1,0 +1,51 @@
+*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:#172f4c;font:15px/1.6 "Microsoft YaHei",Arial,sans-serif}
+header{display:flex;align-items:center;gap:26px;padding:0 28px;height:74px;background:#073968;color:white}
+.brand{font:bold 26px Georgia;letter-spacing:1px}.brand span{font:bold 18px 'Microsoft YaHei';margin-left:12px}
+header a{color:#fff;text-decoration:none;font-size:14px}
+#status{margin-left:auto;color:#c2dff9;font-size:14px;overflow-wrap:anywhere;max-height:65px;overflow:auto}
+header a,header button{white-space:nowrap}
+#retry{background:#ffedc2;color:#593000}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;background:transparent;border:0;border-radius:5px;padding:8px 13px}
+#save,#add,.action{background:#0869bc;color:white;white-space:nowrap}
+#save{background:white;color:#05417b;font-weight:bold}#save:disabled{opacity:.55}
+main{display:grid;grid-template-columns:175px 300px minmax(0,1fr);height:calc(100vh - 74px)}
+nav,aside,article{overflow:auto;padding:20px 14px}
+nav,aside{background:#fff;border-right:1px solid #dfe6f0}
+nav button,aside button{display:block;width:100%;text-align:left;margin-bottom:3px}
+nav button:hover,aside button:hover{background:#f0f6fc}
+nav button.active,aside button.active{background:#e3f1ff;color:#004d96;font-weight:bold}
+nav button small{float:right;color:#5b7795}
+nav button:last-child{border-top:1px solid #d5dfeb;margin-top:12px;padding-top:15px}
+aside button span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+aside button small{display:block;color:#65819e;font-weight:400}
+.tools{display:flex;gap:7px;margin-bottom:16px}#add{width:auto;margin:0}
+article{padding:28px 4vw}
+#heading,#form{max-width:900px;margin:auto}
+h1{font-size:24px;margin:0 0 22px}h1 a{float:right;font-size:14px;color:#07579f;text-decoration:none}
+#form{background:white;border:1px solid #dbe4ee;padding:24px 30px;border-radius:10px}
+label.field{display:block;margin-bottom:18px;font-weight:bold}
+input:not([type=checkbox]),select,textarea{width:100%;min-width:0;border:1px solid #c9d6e4;border-radius:5px;padding:8px 11px;background:white;display:block;font-weight:400}
+.field>input,.field>textarea,.field>select{margin-top:6px}
+textarea{resize:vertical;line-height:1.85}
+input:focus,textarea:focus,select:focus{outline:2px solid #559ce2}
+input[readonly]{background:#eef4f8!important}
+.checks{display:flex;gap:10px 20px;flex-wrap:wrap;margin:8px 0 24px}
+.checks label{display:flex;align-items:center;gap:4px}
+input[type=checkbox]{accent-color:#07579f;width:17px;height:17px}
+h2{font-size:18px;border-top:1px solid #dfe7f0;padding-top:16px;color:#084e8d}
+img{max-width:220px;max-height:146px;display:block;margin-top:9px}
+p{color:#58728c;font-weight:400;font-size:14px}
+.remove{color:#9f302d;background:#fff0ec}.action,.remove{margin:10px 10px 0 0}
+@media(max-width:950px){main{grid-template-columns:135px 205px minmax(0,1fr)}header{gap:14px;padding:10px}.brand span{display:none}article{padding:15px}#form{padding:16px}nav,aside{padding:12px 7px}}
+@media(max-width:700px){header{position:sticky;top:0;height:auto;flex-wrap:wrap;gap:8px 14px}.brand{font-size:18px}#status{margin:0}#save{margin-left:auto}main{display:block;height:auto}nav{display:flex;overflow:auto}nav button{white-space:nowrap}nav button small{display:none}nav button:last-child{margin:0;padding-top:8px;border:none}#list{max-height:160px;overflow:auto}}
+[hidden],body.locked>header,body.locked>main,body:not(.locked)>#login{display:none!important}
+body.locked{min-height:100vh;display:grid;align-items:center;justify-items:center;background:linear-gradient(160deg,#063867,#075989 48%,#edf4fb 48%);padding:20px}
+#login,dialog{background:#fff;width:min(100%,450px);border-radius:12px;padding:34px;box-shadow:0 14px 48px #00254822;border:0;color:#12375c}
+dialog::backdrop{background:#041b35aa}#login h1{margin:22px 0 4px;font-size:26px}#login p{margin:0 0 22px}#login label{font-weight:bold}
+.login-title{display:flex;align-items:center;gap:16px;color:#03457e;font:bold 27px Georgia}
+.login-title span{border-left:1px solid #b5cae4;padding-left:15px;font:16px "Microsoft YaHei"}
+#login input,#enter{width:100%;height:46px;margin:8px 0 10px}#login a{color:#07579f;text-decoration:none}
+#error,#notice{color:#a52820;margin-bottom:14px;font-size:14px}#modify,#logout{padding:5px}
+@media(max-width:1100px){header{gap:12px}.brand span{display:none}}
+@media(max-width:500px){#login,dialog{padding:24px 18px}}

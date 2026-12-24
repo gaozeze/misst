@@ -17,7 +17,8 @@ const catalog = {
     "count": 1,
     "date": "2026-12-24",
     "link": "https://openalex.org/W7204993187"
-   }
+   },
+   "uid": "e1d8d64296fb"
   },
   {
    "year": 2026,
@@ -39,7 +40,8 @@ const catalog = {
     "count": 1,
     "date": "2026-12-24",
     "link": "https://openalex.org/W7212072537"
-   }
+   },
+   "uid": "b2574ebbc916"
   },
   {
    "year": 2026,
@@ -59,7 +61,8 @@ const catalog = {
     "count": 0,
     "date": "2026-12-24",
     "link": "https://openalex.org/W7170077889"
-   }
+   },
+   "uid": "56ee95a6f1d8"
   },
   {
    "year": 2026,
@@ -78,7 +81,8 @@ const catalog = {
     "count": 0,
     "date": "2026-12-24",
     "link": "https://openalex.org/W7171380262"
-   }
+   },
+   "uid": "d4c344b5e25f"
   },
   {
    "year": 2026,
@@ -94,7 +98,8 @@ const catalog = {
     3
    ],
    "key": "https://doi.org/10.21203/rs.3.rs-11334373/v1",
-   "publisher": "https://www.researchsquare.com/article/rs-11334373/v1"
+   "publisher": "https://www.researchsquare.com/article/rs-11334373/v1",
+   "uid": "a13225b4b03d"
   },
   {
    "year": 2026,
@@ -116,7 +121,8 @@ const catalog = {
     "count": 0,
     "date": "2026-12-24",
     "link": "https://openalex.org/W7252428172"
-   }
+   },
+   "uid": "9bbc8c89909b"
   },
   {
    "year": 2026,
@@ -135,7 +141,8 @@ const catalog = {
     "count": 2,
     "date": "2026-12-24",
     "link": "https://openalex.org/W7164313939"
-   }
+   },
+   "uid": "12e883b365b5"
   },
   {
    "year": 2026,
@@ -152,7 +159,8 @@ const catalog = {
     3
    ],
    "key": "https://hdxbzkb.ijournals.cn/hndxzr/article/html/20260613",
-   "publisher": ""
+   "publisher": "",
+   "uid": "7945c93c9c28"
   },
   {
    "year": 2026,
@@ -167,7 +175,8 @@ const catalog = {
     5
    ],
    "key": "https://doi.org/10.13679/j.jdyj.20250061",
-   "publisher": ""
+   "publisher": "",
+   "uid": "ac2517d3493c"
   },
   {
    "year": 2026,
@@ -181,7 +190,8 @@ const catalog = {
     5
    ],
    "key": "https://geodoi.ac.cn/DOIPaper/HTML/2026139401/202601139413.html",
-   "publisher": ""
+   "publisher": "",
+   "uid": "117acc294c8d"
   },
   {
    "year": 2025,
@@ -201,7 +211,8 @@ const catalog = {
     "count": 21,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4415711580"
-   }
+   },
+   "uid": "8c96cd32aa85"
   },
   {
    "year": 2025,
@@ -222,7 +233,8 @@ const catalog = {
     "count": 6,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4412538320"
-   }
+   },
+   "uid": "834879dd7e25"
   },
   {
    "year": 2025,
@@ -241,7 +253,8 @@ const catalog = {
     "count": 1,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4408771232"
-   }
+   },
+   "uid": "c6d0edb1ce36"
   },
   {
    "year": 2025,
@@ -260,7 +273,8 @@ const catalog = {
     "count": 0,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4408771247"
-   }
+   },
+   "uid": "040c1de89621"
   },
   {
    "year": 2025,
@@ -279,7 +293,8 @@ const catalog = {
     "count": 8,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4411804887"
-   }
+   },
+   "uid": "f578f5f70fd0"
   },
   {
    "year": 2025,
@@ -298,7 +313,8 @@ const catalog = {
     "count": 3,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4412409537"
-   }
+   },
+   "uid": "e553ad7b329c"
   },
   {
    "year": 2025,
@@ -317,7 +333,8 @@ const catalog = {
     "count": 1,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4414858069"
-   }
+   },
+   "uid": "3585b0899004"
   },
   {
    "year": 2025,
@@ -336,7 +353,8 @@ const catalog = {
     "count": 4,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4412712765"
-   }
+   },
+   "uid": "e9b395e728f1"
   },
   {
    "year": 2025,
@@ -355,7 +373,8 @@ const catalog = {
     "count": 2,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4414151866"
-   }
+   },
+   "uid": "74655fca46e0"
   },
   {
    "year": 2025,
@@ -374,7 +393,8 @@ const catalog = {
     "count": 4,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4417305886"
-   }
+   },
+   "uid": "100d8f2d5392"
   },
   {
    "year": 2025,
@@ -390,7 +410,8 @@ const catalog = {
     2
    ],
    "key": "https://doi.org/10.3963/j.issn.2095-3844.2025.02.034",
-   "publisher": ""
+   "publisher": "",
+   "uid": "d0459bbb78fc"
   },
   {
    "year": 2025,
@@ -406,7 +427,8 @@ const catalog = {
     3
    ],
    "key": "基于上下文感知网络的低照度内河船舶图像增强技术研究",
-   "publisher": ""
+   "publisher": "",
+   "uid": "5ce3cf0194da"
   },
   {
    "year": 2025,
@@ -420,7 +442,8 @@ const catalog = {
     5
    ],
    "key": "https://geodoi.ac.cn/geodoi.aspx?Id=3910",
-   "publisher": ""
+   "publisher": "",
+   "uid": "21a7d9f24d54"
   },
   {
    "year": 2025,
@@ -434,7 +457,8 @@ const catalog = {
     5
    ],
    "key": "https://geodoi.ac.cn/geodoi.aspx?Id=3738",
-   "publisher": ""
+   "publisher": "",
+   "uid": "a83ba5244fbc"
   },
   {
    "year": 2025,
@@ -448,7 +472,8 @@ const catalog = {
     5
    ],
    "key": "https://geodoi.ac.cn/geodoi.aspx?Id=3765",
-   "publisher": ""
+   "publisher": "",
+   "uid": "13f837aa4725"
   },
   {
    "year": 2025,
@@ -462,7 +487,8 @@ const catalog = {
     5
    ],
    "key": "https://geodoi.ac.cn/geodoi.aspx?Id=3920",
-   "publisher": ""
+   "publisher": "",
+   "uid": "2cfe2a6c1958"
   },
   {
    "year": 2024,
@@ -483,7 +509,8 @@ const catalog = {
     "count": 27,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4401418599"
-   }
+   },
+   "uid": "4ebdf14733e5"
   },
   {
    "year": 2024,
@@ -503,7 +530,8 @@ const catalog = {
     "count": 13,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4398141450"
-   }
+   },
+   "uid": "e6aacaa465e0"
   },
   {
    "year": 2024,
@@ -522,7 +550,8 @@ const catalog = {
     "count": 8,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4404511339"
-   }
+   },
+   "uid": "6160a10e2444"
   },
   {
    "year": 2024,
@@ -541,7 +570,8 @@ const catalog = {
     "count": 7,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4401424227"
-   }
+   },
+   "uid": "a849f0a5b685"
   },
   {
    "year": 2024,
@@ -560,7 +590,8 @@ const catalog = {
     "count": 15,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4404758159"
-   }
+   },
+   "uid": "8daf18c5cabb"
   },
   {
    "year": 2024,
@@ -579,7 +610,8 @@ const catalog = {
     "count": 7,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4396964272"
-   }
+   },
+   "uid": "eaf919450209"
   },
   {
    "year": 2024,
@@ -598,7 +630,8 @@ const catalog = {
     "count": 26,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4399746673"
-   }
+   },
+   "uid": "c4c719a7a80e"
   },
   {
    "year": 2024,
@@ -617,7 +650,8 @@ const catalog = {
     "count": 15,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4400809827"
-   }
+   },
+   "uid": "c7c990b1104b"
   },
   {
    "year": 2024,
@@ -632,7 +666,8 @@ const catalog = {
     1
    ],
    "key": "https://hdxbzkb.ijournals.cn/hndxzr/article/abstract/20241213",
-   "publisher": ""
+   "publisher": "",
+   "uid": "f5febde3cd0b"
   },
   {
    "year": 2024,
@@ -647,7 +682,8 @@ const catalog = {
     1
    ],
    "key": "内河船舶行为建模与视觉融合感知关键技术研究",
-   "publisher": ""
+   "publisher": "",
+   "uid": "eb58f89f5c85"
   },
   {
    "year": 2023,
@@ -667,7 +703,8 @@ const catalog = {
     "count": 102,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4313894583"
-   }
+   },
+   "uid": "88352a6f7576"
   },
   {
    "year": 2023,
@@ -686,7 +723,8 @@ const catalog = {
     "count": 88,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4386727889"
-   }
+   },
+   "uid": "46a42cd9a3a7"
   },
   {
    "year": 2023,
@@ -707,7 +745,8 @@ const catalog = {
     "count": 58,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4362657359"
-   }
+   },
+   "uid": "f992d198eed6"
   },
   {
    "year": 2023,
@@ -728,7 +767,8 @@ const catalog = {
     "count": 22,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4388929811"
-   }
+   },
+   "uid": "6414d5c7d0dc"
   },
   {
    "year": 2023,
@@ -743,7 +783,8 @@ const catalog = {
     1
    ],
    "key": "https://doi.org/10.3963/j.issn.2095-3844.2023.04.034",
-   "publisher": ""
+   "publisher": "",
+   "uid": "5b7c5055545f"
   },
   {
    "year": 2023,
@@ -757,7 +798,8 @@ const catalog = {
     0
    ],
    "key": "桥区水域船舶追越与偏离的非安全行为识别",
-   "publisher": ""
+   "publisher": "",
+   "uid": "be950d33fcab"
   },
   {
    "year": 2023,
@@ -771,7 +813,8 @@ const catalog = {
     5
    ],
    "key": "利用AnyLogic和VISSIM混合仿真的交叉口信号配时优化",
-   "publisher": ""
+   "publisher": "",
+   "uid": "6d0f1bb3288b"
   },
   {
    "year": 2022,
@@ -792,7 +835,8 @@ const catalog = {
     "count": 454,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4303712284"
-   }
+   },
+   "uid": "782ead4d3e66"
   },
   {
    "year": 2022,
@@ -812,7 +856,8 @@ const catalog = {
     "count": 408,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4292567342"
-   }
+   },
+   "uid": "70823a1a6684"
   },
   {
    "year": 2022,
@@ -832,7 +877,8 @@ const catalog = {
     "count": 151,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4224226435"
-   }
+   },
+   "uid": "2f4c74584eea"
   },
   {
    "year": 2022,
@@ -851,7 +897,8 @@ const catalog = {
     "count": 123,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4285891035"
-   }
+   },
+   "uid": "ec729585990e"
   },
   {
    "year": 2022,
@@ -870,7 +917,8 @@ const catalog = {
     "count": 70,
     "date": "2026-12-24",
     "link": "https://openalex.org/W4283766735"
-   }
+   },
+   "uid": "fbed0c00aa45"
   },
   {
    "year": 2022,
@@ -884,7 +932,8 @@ const catalog = {
     0
    ],
    "key": "大风浪环境下的船舶气象航线优化设计",
-   "publisher": ""
+   "publisher": "",
+   "uid": "24fb5c689409"
   },
   {
    "year": 2021,
@@ -898,7 +947,8 @@ const catalog = {
     0
    ],
    "key": "https://doi.org/10.16182/j.issn1004731x.joss.19-0526",
-   "publisher": ""
+   "publisher": "",
+   "uid": "d984f8ec816d"
   },
   {
    "year": 2020,
@@ -917,7 +967,8 @@ const catalog = {
     "count": 41,
     "date": "2026-12-24",
     "link": "https://openalex.org/W3025102865"
-   }
+   },
+   "uid": "7f8370387da6"
   },
   {
    "year": 2020,
@@ -936,7 +987,8 @@ const catalog = {
     "count": 11,
     "date": "2026-12-24",
     "link": "https://openalex.org/W3022888245"
-   }
+   },
+   "uid": "b7ee8f5c1a27"
   },
   {
    "year": 2020,
@@ -955,7 +1007,8 @@ const catalog = {
     "count": 0,
     "date": "2026-12-24",
     "link": "https://openalex.org/W2999168388"
-   }
+   },
+   "uid": "8268798c28c5"
   },
   {
    "year": 2020,
@@ -969,7 +1022,8 @@ const catalog = {
     0
    ],
    "key": "https://doi.org/10.3969/j.issn.1000-4653.2020.03.003",
-   "publisher": ""
+   "publisher": "",
+   "uid": "9f59770af047"
   },
   {
    "year": 2020,
@@ -983,7 +1037,8 @@ const catalog = {
     0
    ],
    "key": "船舶碰撞损伤临界态势界定研究",
-   "publisher": ""
+   "publisher": "",
+   "uid": "fdac59fc226e"
   },
   {
    "year": 2019,
@@ -1002,7 +1057,8 @@ const catalog = {
     "count": 73,
     "date": "2026-12-24",
     "link": "https://openalex.org/W2912705167"
-   }
+   },
+   "uid": "bacaad9f4e2f"
   },
   {
    "year": 2019,
@@ -1021,7 +1077,8 @@ const catalog = {
     "count": 1,
     "date": "2026-12-24",
     "link": "https://openalex.org/W2966889146"
-   }
+   },
+   "uid": "0640f34dc63c"
   },
   {
    "year": 2019,
@@ -1040,7 +1097,8 @@ const catalog = {
     "count": 0,
     "date": "2026-12-24",
     "link": "https://openalex.org/W2978597084"
-   }
+   },
+   "uid": "821e58ab7aba"
   },
   {
    "year": 2019,
@@ -1054,7 +1112,8 @@ const catalog = {
     0
    ],
    "key": "https://onepetro.org/ISOPEIOPEC/proceedings/ISOPE19/All-ISOPE19/ISOPE-I-19-646/21627",
-   "publisher": ""
+   "publisher": "",
+   "uid": "e1434f94fef0"
   },
   {
    "year": 2018,
@@ -1073,7 +1132,8 @@ const catalog = {
     "count": 34,
     "date": "2026-12-24",
     "link": "https://openalex.org/W2801038925"
-   }
+   },
+   "uid": "72e0c0c5367a"
   },
   {
    "year": 2018,
@@ -1092,7 +1152,8 @@ const catalog = {
     "count": 7,
     "date": "2026-12-24",
     "link": "https://openalex.org/W2801675588"
-   }
+   },
+   "uid": "d4571c57e861"
   },
   {
    "year": 2018,
@@ -1111,7 +1172,8 @@ const catalog = {
     "count": 3,
     "date": "2026-12-24",
     "link": "https://openalex.org/W2805315042"
-   }
+   },
+   "uid": "dc3f0afb96ab"
   },
   {
    "year": 2018,
@@ -1130,7 +1192,8 @@ const catalog = {
     "count": 3,
     "date": "2026-12-24",
     "link": "https://openalex.org/W2898343611"
-   }
+   },
+   "uid": "e2d3976c0c4e"
   },
   {
    "year": 2018,
@@ -1144,7 +1207,8 @@ const catalog = {
     0
    ],
    "key": "https://onepetro.org/ISOPEIOPEC/proceedings/ISOPE18/All-ISOPE18/ISOPE-I-18-514/20776",
-   "publisher": ""
+   "publisher": "",
+   "uid": "97edcf1048d1"
   },
   {
    "year": 2017,
@@ -1158,7 +1222,8 @@ const catalog = {
     0
    ],
    "key": "https://onepetro.org/ISOPEIOPEC/proceedings/ISOPE17/All-ISOPE17/ISOPE-I-17-280/17818",
-   "publisher": ""
+   "publisher": "",
+   "uid": "6ad04171f6c8"
   },
   {
    "year": 2017,
@@ -1172,7 +1237,8 @@ const catalog = {
     0
    ],
    "key": "https://onepetro.org/ISOPEIOPEC/proceedings/ISOPE17/All-ISOPE17/ISOPE-I-17-279/17964",
-   "publisher": ""
+   "publisher": "",
+   "uid": "821f1297a707"
   },
   {
    "year": 2017,
@@ -1186,7 +1252,8 @@ const catalog = {
     0
    ],
    "key": "闽江口水域船舶定线制",
-   "publisher": ""
+   "publisher": "",
+   "uid": "922ba5448aab"
   },
   {
    "year": 2016,
@@ -1200,7 +1267,8 @@ const catalog = {
     0
    ],
    "key": "https://onepetro.org/ISOPEIOPEC/proceedings/ISOPE16/All-ISOPE16/ISOPE-I-16-401/16859",
-   "publisher": ""
+   "publisher": "",
+   "uid": "df986527594e"
   },
   {
    "year": 2016,
@@ -1214,7 +1282,8 @@ const catalog = {
     0
    ],
    "key": "https://onepetro.org/ISOPEIOPEC/proceedings/ISOPE16/All-ISOPE16/ISOPE-I-16-402/16885",
-   "publisher": ""
+   "publisher": "",
+   "uid": "b496d5cf6de7"
   },
   {
    "year": 2015,
@@ -1233,7 +1302,8 @@ const catalog = {
     "count": 9,
     "date": "2026-12-24",
     "link": "https://openalex.org/W2162957446"
-   }
+   },
+   "uid": "5f1bc865b97c"
   },
   {
    "year": 2015,
@@ -1247,7 +1317,8 @@ const catalog = {
     0
    ],
    "key": "https://onepetro.org/ISOPEIOPEC/proceedings/ISOPE15/All-ISOPE15/ISOPE-I-15-389/14712",
-   "publisher": ""
+   "publisher": "",
+   "uid": "e9cef3d33cbb"
   },
   {
    "year": 2015,
@@ -1261,7 +1332,8 @@ const catalog = {
     0
    ],
    "key": "https://onepetro.org/ISOPEIOPEC/proceedings/ISOPE15/All-ISOPE15/ISOPE-I-15-402/14948",
-   "publisher": ""
+   "publisher": "",
+   "uid": "fc4ad3d52c23"
   },
   {
    "year": 2015,
@@ -1275,7 +1347,8 @@ const catalog = {
     0
    ],
    "key": "https://onepetro.org/ISOPEIOPEC/proceedings/ISOPE15/All-ISOPE15/ISOPE-I-15-416/14934",
-   "publisher": ""
+   "publisher": "",
+   "uid": "449f1f6b4297"
   },
   {
    "year": 2014,
@@ -1289,7 +1362,8 @@ const catalog = {
     0
    ],
    "key": "https://onepetro.org/ISOPEIOPEC/proceedings/ISOPE14/All-ISOPE14/ISOPE-I-14-511/14174",
-   "publisher": ""
+   "publisher": "",
+   "uid": "7704a8a400d2"
   },
   {
    "year": 2014,
@@ -1303,7 +1377,8 @@ const catalog = {
     0
    ],
    "key": "https://onepetro.org/ISOPEIOPEC/proceedings/ISOPE14/All-ISOPE14/ISOPE-I-14-497/14243",
-   "publisher": ""
+   "publisher": "",
+   "uid": "6671c1fcd05b"
   },
   {
    "year": 2014,
@@ -1317,7 +1392,8 @@ const catalog = {
     0
    ],
    "key": "大型无动力船舶码头系泊防台关键技术及应用",
-   "publisher": ""
+   "publisher": "",
+   "uid": "bc0e9ed5df1f"
   },
   {
    "year": 2013,
@@ -1336,7 +1412,8 @@ const catalog = {
     "count": 1,
     "date": "2026-12-24",
     "link": "https://openalex.org/W2188671501"
-   }
+   },
+   "uid": "bb87ea8a899c"
   },
   {
    "year": 2012,
@@ -1350,7 +1427,8 @@ const catalog = {
     0
    ],
    "key": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=JTKJ201204019",
-   "publisher": ""
+   "publisher": "",
+   "uid": "92cd73276630"
   },
   {
    "year": 2012,
@@ -1369,7 +1447,8 @@ const catalog = {
     "count": 0,
     "date": "2026-12-24",
     "link": "https://openalex.org/W1983478227"
-   }
+   },
+   "uid": "e0d386f57ef5"
   },
   {
    "year": 2011,
@@ -1388,7 +1467,8 @@ const catalog = {
     "count": 8,
     "date": "2026-12-24",
     "link": "https://openalex.org/W2147513935"
-   }
+   },
+   "uid": "dde4c637bc7b"
   },
   {
    "year": 2011,
@@ -1402,7 +1482,8 @@ const catalog = {
     0
    ],
    "key": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=ZAQK201107026",
-   "publisher": ""
+   "publisher": "",
+   "uid": "2ce8afdd3704"
   },
   {
    "year": 2011,
@@ -1421,7 +1502,8 @@ const catalog = {
     "count": 0,
     "date": "2026-12-24",
     "link": "https://openalex.org/W2117135145"
-   }
+   },
+   "uid": "8a996c32e373"
   },
   {
    "year": 2010,
@@ -1440,7 +1522,8 @@ const catalog = {
     "count": 4,
     "date": "2026-12-24",
     "link": "https://openalex.org/W1989623125"
-   }
+   },
+   "uid": "deea3c0d2523"
   },
   {
    "year": 2010,
@@ -1459,7 +1542,8 @@ const catalog = {
     "count": 0,
     "date": "2026-12-24",
     "link": "https://openalex.org/W1994121498"
-   }
+   },
+   "uid": "ddc862dc426a"
   }
  ],
  "patentRecords": [
@@ -1476,7 +1560,8 @@ const catalog = {
     3
    ],
    "number": "US11948344B2",
-   "official": ""
+   "official": "",
+   "uid": "9818a99e3080"
   },
   {
    "no": "ZL202210810325.0",
@@ -1490,7 +1575,8 @@ const catalog = {
     3
    ],
    "number": "CN115147723B",
-   "official": ""
+   "official": "",
+   "uid": "c6a262ad818b"
   },
   {
    "no": "ZL202310579942.9",
@@ -1504,7 +1590,8 @@ const catalog = {
     3
    ],
    "number": "CN116596792B",
-   "official": ""
+   "official": "",
+   "uid": "cf84f5872ee6"
   },
   {
    "no": "ZL202211500858.5",
@@ -1517,7 +1604,8 @@ const catalog = {
     1
    ],
    "number": "CN116150951B",
-   "official": ""
+   "official": "",
+   "uid": "95e55dfd1092"
   },
   {
    "no": "ZL202223117745.5",
@@ -1529,7 +1617,8 @@ const catalog = {
     0
    ],
    "number": "CN218956800U",
-   "official": ""
+   "official": "",
+   "uid": "7d54e940f6d7"
   },
   {
    "no": "ZL202510292445.X",
@@ -1544,7 +1633,8 @@ const catalog = {
     3
    ],
    "number": "CN120198861B",
-   "official": ""
+   "official": "",
+   "uid": "74b6734cfb12"
   },
   {
    "no": "ZL202010985341.4",
@@ -1556,7 +1646,8 @@ const catalog = {
     0
    ],
    "number": "CN112113571B",
-   "official": ""
+   "official": "",
+   "uid": "41970b9630dd"
   },
   {
    "no": "ZL202010987645.4",
@@ -1568,7 +1659,8 @@ const catalog = {
     0
    ],
    "number": "CN112113573B",
-   "official": ""
+   "official": "",
+   "uid": "8ed4cabf0c19"
   },
   {
    "no": "ZL201810532632.0",
@@ -1580,7 +1672,8 @@ const catalog = {
     0
    ],
    "number": "CN108710372B",
-   "official": ""
+   "official": "",
+   "uid": "3fe73c3514a5"
   },
   {
    "no": "ZL202022855209.X",
@@ -1592,7 +1685,8 @@ const catalog = {
     0
    ],
    "number": "",
-   "official": ""
+   "official": "",
+   "uid": "41c3010c0801"
   },
   {
    "no": "ZL202310146903.X",
@@ -1604,7 +1698,8 @@ const catalog = {
     0
    ],
    "number": "CN116203954B",
-   "official": ""
+   "official": "",
+   "uid": "3c253737f69d"
   }
  ],
  "personalPatents": [
@@ -1618,7 +1713,8 @@ const catalog = {
     5
    ],
    "number": "CN121661042A",
-   "official": ""
+   "official": "",
+   "uid": "064fa59b5ea5"
   },
   {
    "no": "202610048479.9",
@@ -1630,7 +1726,8 @@ const catalog = {
     5
    ],
    "number": "CN121527435B",
-   "official": ""
+   "official": "",
+   "uid": "d62cd3a639a4"
   },
   {
    "no": "202511044197.3",
@@ -1642,7 +1739,8 @@ const catalog = {
     5
    ],
    "number": "CN120544000B",
-   "official": ""
+   "official": "",
+   "uid": "3d0d1442edfc"
   },
   {
    "no": "202510763252.8",
@@ -1654,7 +1752,8 @@ const catalog = {
     5
    ],
    "number": "CN120259803A",
-   "official": ""
+   "official": "",
+   "uid": "bbceab14f68e"
   },
   {
    "no": "202510542189.5",
@@ -1666,7 +1765,8 @@ const catalog = {
     5
    ],
    "number": "CN120071204B",
-   "official": ""
+   "official": "",
+   "uid": "6e68a121078e"
   },
   {
    "no": "202411853717.0",
@@ -1678,7 +1778,8 @@ const catalog = {
     5
    ],
    "number": "CN119313888B",
-   "official": ""
+   "official": "",
+   "uid": "03f20e0cdba1"
   },
   {
    "no": "202210260210.9",
@@ -1690,7 +1791,8 @@ const catalog = {
     5
    ],
    "number": "CN114808789A",
-   "official": ""
+   "official": "",
+   "uid": "57ce92008c2e"
   },
   {
    "no": "202311356612.X",
@@ -1702,7 +1804,8 @@ const catalog = {
     5
    ],
    "number": "CN117184465A",
-   "official": ""
+   "official": "",
+   "uid": "70084f4e8482"
   }
  ],
  "software": [
@@ -1711,35 +1814,40 @@ const catalog = {
    "no": "2024SR0127018",
    "people": [
     5
-   ]
+   ],
+   "uid": "d2165138e7b1"
   },
   {
    "title": "储电式海洋漂流浮标温度数据监测系统V1.0",
    "no": "2024SR0125414",
    "people": [
     5
-   ]
+   ],
+   "uid": "957765eb67b8"
   },
   {
    "title": "海上溢油痕迹特征智能识别分析软件V1.0",
    "no": "2025SR1287069",
    "people": [
     5
-   ]
+   ],
+   "uid": "b0fe91f6d08d"
   },
   {
    "title": "基于PSA的北极东北航线风险评估系统V1.0",
    "no": "2025SR0365752",
    "people": [
     5
-   ]
+   ],
+   "uid": "1c5d19f5d5b6"
   },
   {
    "title": "基于平台基雷达的海洋牧场溢油目标检测与追踪系统V1.0",
    "no": "2025SR0355999",
    "people": [
     5
-   ]
+   ],
+   "uid": "e8e7fc2b6b6b"
   }
  ]
 };
