@@ -10,7 +10,7 @@ const schema={
  awards:['科研获奖','title:成果名称 year:年份 prize:奖项 people:获奖成员:multi'],
  news:['团队动态','date:日期或分类 title:标题 body:内容:long image:配图:image'],
  topics:['研究方向','title:研究方向 body:内容:long caption:图注 image:配图:image'],
- applications:['成果应用','title:名称 body:内容:long'],
+ applications:['成果应用','title:名称 section:分类:工程与培训|试用系统|应用概览 partner:应用单位 period:应用时间 body:内容:long'],
  scenes:['首页轮播','caption:图注 image:照片:image'],
  backups:['历史备份','']
 }
@@ -174,6 +174,28 @@ function editor(){
  }
  if(active==='projects')form.append(create('p','在研项目只展示郑元洲老师，保留主持或参与身份。'))
  for(const f of fields())field(item,f,form)
+ if(detailed.includes(active)){
+  if(item.uid){
+   const link=create('a','查看详情')
+   link.href=(cloudMode?'../':'/')+'result.html?id='+encodeURIComponent(item.uid)
+   link.target='_blank';link.rel='noopener';h.prepend(link)
+  }
+  form.append(create('p','在正文中将小标题单独写为【小标题】。配图可以点击放大。'))
+  if(item.demo){
+   const pic=create('img')
+   pic.src=imgSrc(item.demo);form.append(pic,button('移除演示图',()=>{delete item.demo;editor();change()},'remove'))
+  }
+  if(!item.gallery)item.gallery=[]
+  for(const [i,pic] of item.gallery.entries()){
+   const panel=create('div')
+   panel.append(create('h2','附图 '+(i+1)))
+   field(pic,['image','选择图片','image'],panel)
+   field(pic,['caption','图片说明'],panel)
+   panel.append(button('移除附图',()=>{item.gallery.splice(i,1);editor();change()},'remove'))
+   form.append(panel)
+  }
+  form.append(button('添加附图',()=>{item.gallery.push({image:'',caption:''});editor();change();document.querySelector('#form h2:last-of-type')?.scrollIntoView({block:'center'})},'action'))
+ }
  if(active==='publications'){
   const met=data().metrics[item.key]||{}
   form.append(create('h2','下载量与被引量'),create('p','空白表示缺少数据。0 表示确认为零。请填写真实统计来源与采集日期。'))

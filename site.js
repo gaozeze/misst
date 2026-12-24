@@ -18,7 +18,7 @@ render('.records',projects,p=>record([p.date,resultLink(p),p.type+(p.code?'　·
 render('.patents',catalog.patentRecords,patentView)
 render('.awards',awards,p=>record([p.year,resultLink(p),p.prize]))
 render('.topics',topics,({title,uid,body:text,image:file,caption})=>`<article class="topic">
-  <div><h3>${resultLink({title,uid})}</h3><p>${text}</p></div>
+  <div><h3>${resultLink({title,uid})}</h3><p>${text}</p><a class="result-more" href="${detailURL(uid)}">查看研究成果</a></div>
   <details><summary>${caption}</summary><img loading="lazy" src="${siteImage(file)}" alt="${caption}"></details></article>`)
 let scene=0
 function cycle(step){
@@ -30,28 +30,22 @@ function cycle(step){
   $('#count').textContent=(scene+1)+' / '+scenes.length
 }
 const slideBox=$('.opening figure'),motion=matchMedia('(prefers-reduced-motion: reduce)')
-let paused=motion.matches,hovered=false,slideTimer
-const rotate=document.createElement('button')
-rotate.id='rotate'
-$('.controls').prepend(rotate)
+let hovered=false,slideTimer
 function schedule(){
   clearTimeout(slideTimer)
   if(document.body.classList.contains('standalone'))return
-  rotate.textContent=paused?'播放':'暂停'
-  rotate.setAttribute('aria-label',paused?'开始自动轮播':'暂停自动轮播')
-  const stopped=paused||hovered||slideBox.querySelector(':focus-visible')||
+  const stopped=motion.matches||hovered||slideBox.querySelector(':focus-visible')||
      document.hidden||$('#home').hidden||scenes.length<2
   $('figcaption span').setAttribute('aria-live',stopped?'polite':'off')
   if(!stopped)slideTimer=setTimeout(()=>{cycle(1);schedule()},3000)
 }
-rotate.onclick=()=>{paused=!paused;schedule()}
 $('#next').onclick=()=>{cycle(1);schedule()}
 $('#prev').onclick=()=>{cycle(-1);schedule()}
 slideBox.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){hovered=true;schedule()}})
 slideBox.addEventListener('pointerleave',()=>{hovered=false;schedule()})
 for(const name of ['focusin','focusout'])slideBox.addEventListener(name,()=>queueMicrotask(schedule))
 document.addEventListener('visibilitychange',schedule)
-motion.addEventListener('change',()=>{paused=motion.matches;schedule()})
+motion.addEventListener('change',schedule)
 schedule()
 function displayTab(id){
   const tab=document.querySelector('nav [data-tab="'+id+'"]')
@@ -66,7 +60,7 @@ $('nav').onclick=event=>{
   if(!tab)return
   const id=tab.dataset.tab
   displayTab(id)
-  history.replaceState({tab:id},'')
+  history.replaceState({tab:id},'',location.protocol==='file:'?location.href:'?tab='+id)
 }
 const startTab=history.state?.tab || new URLSearchParams(location.search).get('tab')
 if([...$('nav').children].some(b=>b.dataset.tab===startTab))displayTab(startTab)
@@ -92,18 +86,103 @@ $('#search input').oninput=event=>{
 }
 
 
-document.querySelectorAll('.application').forEach((section,i)=>{
- const item=content.applications[i]
- section.querySelector('h3').innerHTML=resultLink(item)
- const a=document.createElement('a')
- a.className='result-more';a.href=detailURL(item.uid);a.textContent='查看成果详情'
- section.append(a)
-})
+function card(item,compact=false){
+ const file=item.cover||item.demo||item.image
+ return '<a class="showcase-link" href="'+detailURL(item.uid)+'">'+
+  (file?'<div class="illustration"><img loading="lazy" src="'+siteImage(file)+'" alt="'+escapeText(item.captionDetail||item.caption||item.title)+'"></div>':'')+
+  '<div class="blurb">'+(item.partner?'<span>'+escapeText(item.partner)+'</span>':'')+
+  '<h3>'+escapeText(item.title)+'</h3>'+(compact?'':'<p>'+escapeText(item.body||'')+'</p><span class="read-entry">查看详情</span>')+'</div></a>'
+}
+function renderWork(){
+ const apps=content.applications
+ 
+ render('.spotlights',topics.slice(0,5),o=>card(o,true))
+ const sets=[['研究成果',topics],['应用案例',apps.filter(o=>!o.demo&&o.section!=='试用系统')],['试用系统',apps.filter(o=>o.demo||o.section==='试用系统')]]
+ const select=(index,update)=>{
+  const choice=sets[index]||sets[0]
+  for(const [i,b] of Array.from($('.result-tabs').children).entries())b.setAttribute('aria-pressed',String(index===i))
+  render('.result-cards',choice[1],o=>card(o))
+  if(update)history.replaceState({tab:'showcase',group:index},'',location.protocol==='file:'?location.href:'?tab=showcase&group='+index)
+ }
+ for(const [i,[label,items]] of sets.entries()){
+  const b=document.createElement('button')
+  b.textContent=label+'（'+items.length+'）'
+  b.onclick=()=>select(i,true);$('.result-tabs').append(b)
+ }
+ const group=Number(history.state?.group??new URLSearchParams(location.search).get('group'))
+ select([0,1,2].includes(group)?group:0,false)
+ document.querySelectorAll('.application').forEach((section,i)=>{
+  const item=apps[i]
+  section.innerHTML=card(item,true)
+ })
+}
+renderWork()
+function renderDetail(box,p,groups){
+ const figures=[{image:p.cover||p.demo||p.image,caption:p.captionDetail||p.caption},...(p.gallery||[])].filter(pic=>pic.image)
+ const open=(i)=>{
+  const dialog=document.createElement('dialog')
+  dialog.className='zoom-view'
+  dialog.innerHTML='<div class="zoom-tools"><button aria-label="上一张">‹</button><span></span><button aria-label="下一张">›</button><button class="close" aria-label="关闭">关闭</button></div><div class="zoom-stage"><img alt=""></div><p></p>'
+  const frame=dialog.querySelector('img'),actions=dialog.querySelectorAll('button')
+  const show=(index)=>{
+   i=(index+figures.length)%figures.length
+   const pic=figures[i]
+   frame.className=pic.image==='result-09-00.png'?'turn':''
+   frame.src=siteImage(pic.image);frame.alt=pic.caption||p.title
+   dialog.querySelector('p').textContent=frame.alt
+   dialog.querySelector('span').textContent=(i+1)+' / '+figures.length
+  }
+  frame.onclick=()=>frame.classList.toggle('full-size')
+  actions[0].onclick=()=>show(i-1)
+  actions[1].onclick=()=>show(i+1)
+  if(figures.length===1)actions[0].hidden=actions[1].hidden=true
+  actions[2].onclick=()=>dialog.close()
+  dialog.onkeydown=e=>{if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)}
+  dialog.onclick=e=>{if(e.target===dialog||e.target.className==='zoom-stage')dialog.close()}
+  dialog.onclose=()=>{dialog.remove();document.body.classList.remove('viewing')}
+  show(i);document.body.append(dialog);document.body.classList.add('viewing');dialog.showModal()
+ }
+ const illustration=i=>{
+  const pic=figures[i],b=document.createElement('button'),img=document.createElement('img'),cap=document.createElement('span')
+  b.className='study-image';b.onclick=()=>open(i)
+  b.setAttribute('aria-label','放大查看 · '+(pic.caption||p.title))
+  img.src=siteImage(pic.image);img.alt=pic.caption||p.title
+  if(i)img.loading='lazy'
+  if(pic.image==='result-09-00.png')img.className='turn'
+  cap.textContent=pic.caption||p.title
+  b.append(img,cap);return b
+ }
+ const text=(tag,line)=>{const node=document.createElement(tag);node.textContent=line;box.append(node)}
+ for(const line of (p.body||'').split('\n').filter(Boolean))text('p',line)
+ if(figures.length)box.append(illustration(0))
+ for(const line of (p.detail||'').split('\n').filter(Boolean)){
+  if(/^【.+】$/.test(line))text('h3',line.slice(1,-1))
+  else text('p',line)
+ }
+ if(figures.length>1){
+  text('h3','研究图示')
+  const gallery=document.createElement('div')
+  gallery.className='study-gallery'
+  for(let i=1;i<figures.length;i++)gallery.append(illustration(i))
+  box.append(gallery)
+ }
+ const linked=(p.related||[]).map(uid=>groups.flatMap(([rows,label])=>rows.filter(o=>o.uid===uid).map(o=>[o,label]))[0]).filter(Boolean)
+ if(linked.length){
+  text('h3','相关成果')
+  const refs=document.createElement('div');refs.className='references'
+  for(const [item,label] of linked){
+   const link=document.createElement('a'),kind=document.createElement('span')
+   link.href=detailURL(item.uid);kind.textContent=label
+   link.append(kind,item.title);refs.append(link)
+  }
+  box.append(refs)
+ }
+}
 if(document.body.classList.contains('standalone'))showDetail()
 function showDetail(){
  const id=new URLSearchParams(location.search).get('id')
  const groups=[
-  [content.applications,'成果应用','research'],[topics,'研究方向','research'],
+  [content.applications,'应用案例','showcase'],[topics,'研究成果','showcase'],
   [projects,'科研项目','projects'],[awards,'科研获奖','honors'],
   [catalog.publications,'论文著作','pubs'],[catalog.patentRecords,'团队专利','honors'],
   [catalog.personalPatents,'个人专利与申请','honors'],[catalog.software,'软件著作权','honors'],
@@ -117,10 +196,10 @@ function showDetail(){
   const b=e.target.closest('button')
   if(b)location.href='index.html?tab='+b.dataset.tab
  }
- const back='index.html?tab='+tab
+ const back='index.html?tab='+tab+(rows===content.applications?'&group='+(item?.section==='试用系统'?2:1):'')
  main.innerHTML='<div class="result-trail"><a href="index.html">首页</a> / <a href="'+back+'">'+label+'</a> / 详情</div>'
  if(!item){main.insertAdjacentHTML('beforeend','<p>该条目已更新或移除。请返回栏目查看最新成果。</p>');return}
- const p=item,title=escapeText(p.title),index=rows.indexOf(item)
+ const p=item,title=escapeText(p.title),siblings=rows===content.applications?rows.filter(o=>(o.section==='试用系统')===(p.section==='试用系统')):rows,index=siblings.indexOf(item)
  document.title=p.title+' | '+content.settings.short
  const box=document.createElement('article')
  box.className='result-body'
@@ -137,25 +216,15 @@ function showDetail(){
   meta=part('项目类别',p.type)+part('研究期限',p.date)+part('项目编号',p.code)+part('团队成员',projectInfo(p))
  }else if(rows===awards)meta=part('获奖年份',p.year)+part('奖项',p.prize)+part('获奖成员',list)
  else if(rows===catalog.software)meta=part('登记号',p.no)+part('关联成员',list)
+ else if(rows===content.applications)meta=part('应用单位',p.partner)+part('应用时间',p.period)+part('系统状态',p.section==='试用系统'?'试用':'')
  else if(p.date)meta=part('时间',p.date)
- box.innerHTML='<div class="result-type">'+label+'</div><h1>'+title+'</h1>'+(meta?'<dl>'+meta+'</dl>':'')
+ box.innerHTML='<div class="result-type">'+(p.section==='试用系统'?'试用系统':label)+'</div><h1>'+title+'</h1>'+(meta?'<dl>'+meta+'</dl>':'')
  if(extra){
   const temp=document.createElement('div');temp.innerHTML=extra
   for(const el of temp.querySelectorAll('.outlets,.stat'))box.append(el)
  }
- for(const s of [p.body,p.detail])if(s)for(const line of s.split('\n').filter(t=>t.trim())){
-  const text=document.createElement('p');text.textContent=line;box.append(text)
- }
- const file=p.cover||p.image
- if(file){
-  const figure=document.createElement('div'),pic=document.createElement('img')
-  figure.className='result-image'
-  pic.src=siteImage(file);pic.alt=p.captionDetail||p.caption||p.title;figure.append(pic)
-  const caption=p.cover?p.captionDetail:p.caption
-  if(caption)figure.append(document.createTextNode(caption))
-  box.append(figure)
- }
- const next=rows[(index+1)%rows.length]
+ renderDetail(box,p,groups)
+ const next=siblings[(index+1)%siblings.length]
  box.insertAdjacentHTML('beforeend','<div class="result-foot"><a href="'+back+'">返回'+label+'</a>'+(next!==p?'<div>下一项　'+resultLink(next)+'</div>':'')+'</div>')
  main.append(box)
 }

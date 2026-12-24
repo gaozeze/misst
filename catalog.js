@@ -18,7 +18,13 @@ const catalog = {
     "date": "2026-12-24",
     "link": "https://openalex.org/W7204993187"
    },
-   "uid": "e1d8d64296fb"
+   "uid": "e1d8d64296fb",
+   "detail": "无人机在低照度环境下获取的水面画面往往对比度低，远处船体边缘不易辨认。该研究围绕无人机海事监控，将低照度视觉处理与船舶目标定位结合，研究端到端的检测方法。",
+   "cover": "result-24-05.jpeg",
+   "captionDetail": "相关研究示意 · 复杂环境下的船舶视觉感知与图像增强",
+   "related": [
+    "519f1d0673f2"
+   ]
   },
   {
    "year": 2026,
@@ -41,7 +47,13 @@ const catalog = {
     "date": "2026-12-24",
     "link": "https://openalex.org/W7212072537"
    },
-   "uid": "b2574ebbc916"
+   "uid": "b2574ebbc916",
+   "detail": "研究把船舶短期运动趋势预测与异常行为检测联系起来。通过分析时空航迹及其变化，为船舶驶近桥梁时的碰撞风险预警提供判断依据。",
+   "cover": "result-20-04.jpg",
+   "captionDetail": "相关研究示意 · 融合多元要素的船舶轨迹智能预测",
+   "related": [
+    "97b5830c315d"
+   ]
   },
   {
    "year": 2026,
@@ -160,7 +172,13 @@ const catalog = {
    ],
    "key": "https://hdxbzkb.ijournals.cn/hndxzr/article/html/20260613",
    "publisher": "",
-   "uid": "7945c93c9c28"
+   "uid": "7945c93c9c28",
+   "detail": "研究以 AIS 航行记录为依据，分析桥区船舶的运动特征，从连续变化的航速、航向与位置中检测非安全行为。",
+   "cover": "result-17-03.png",
+   "captionDetail": "相关研究示意 · 船舶行为建模与异常行为检测",
+   "related": [
+    "b65292e75e68"
+   ]
   },
   {
    "year": 2026,
@@ -234,7 +252,13 @@ const catalog = {
     "date": "2026-12-24",
     "link": "https://openalex.org/W4412538320"
    },
-   "uid": "834879dd7e25"
+   "uid": "834879dd7e25",
+   "detail": "针对内河监控中目标尺度差异大、船舶相互遮挡等问题，研究增强型船舶检测算法。团队通过网络结构改进和多种检测模型的对比实验，评估六类船舶目标的识别表现。",
+   "cover": "result-27-00.jpeg",
+   "captionDetail": "相关研究示意 · 面向内河复杂场景的多任务船舶目标检测",
+   "related": [
+    "dc687e44f565"
+   ]
   },
   {
    "year": 2025,
@@ -274,7 +298,13 @@ const catalog = {
     "date": "2026-12-24",
     "link": "https://openalex.org/W4408771247"
    },
-   "uid": "040c1de89621"
+   "uid": "040c1de89621",
+   "detail": "雨丝叠加在船体和远岸背景上，容易干扰边缘辨识。论文面向复杂自然环境中的单幅船舶图像，研究去除雨纹干扰并保留船舶细节的方法。",
+   "cover": "result-24-04.jpeg",
+   "captionDetail": "相关研究示意 · 复杂环境下的船舶视觉感知与图像增强",
+   "related": [
+    "519f1d0673f2"
+   ]
   },
   {
    "year": 2025,
@@ -428,7 +458,13 @@ const catalog = {
    ],
    "key": "基于上下文感知网络的低照度内河船舶图像增强技术研究",
    "publisher": "",
-   "uid": "5ce3cf0194da"
+   "uid": "5ce3cf0194da",
+   "detail": "研究聚焦低照度条件下的内河船舶图像。通过上下文感知网络利用周围区域的信息，分析暗部船体轮廓和局部细节的恢复问题。",
+   "cover": "result-24-05.jpeg",
+   "captionDetail": "相关研究示意 · 复杂环境下的船舶视觉感知与图像增强",
+   "related": [
+    "519f1d0673f2"
+   ]
   },
   {
    "year": 2025,
@@ -510,7 +546,13 @@ const catalog = {
     "date": "2026-12-24",
     "link": "https://openalex.org/W4401418599"
    },
-   "uid": "4ebdf14733e5"
+   "uid": "4ebdf14733e5",
+   "detail": "团队改进 AOD-Net，将混合空洞卷积与通道、像素注意力相结合，并通过结构相似性与像素误差的联合约束，兼顾自然场景中的雾气去除、色彩与亮度保持。",
+   "cover": "dehaze.jpg",
+   "captionDetail": "相关研究示意 · 复杂环境下的船舶视觉感知与图像增强",
+   "related": [
+    "519f1d0673f2"
+   ]
   },
   {
    "year": 2024,
@@ -667,7 +709,13 @@ const catalog = {
    ],
    "key": "https://hdxbzkb.ijournals.cn/hndxzr/article/abstract/20241213",
    "publisher": "",
-   "uid": "f5febde3cd0b"
+   "uid": "f5febde3cd0b",
+   "detail": "模型将卷积网络提取局部特征的能力与 LSTM 分析时间序列的能力结合，研究桥区超速、掉头、横越和锚泊行为的检测，比较不同分类模型的识别结果。",
+   "cover": "result-18-01.png",
+   "captionDetail": "相关研究示意 · 船舶行为建模与异常行为检测",
+   "related": [
+    "b65292e75e68"
+   ]
   },
   {
    "year": 2024,
@@ -683,7 +731,13 @@ const catalog = {
    ],
    "key": "内河船舶行为建模与视觉融合感知关键技术研究",
    "publisher": "",
-   "uid": "eb58f89f5c85"
+   "uid": "eb58f89f5c85",
+   "detail": "专著围绕内河船舶行为建模与视觉融合感知展开，涉及航行数据分析、视觉目标跟踪及不同来源船舶信息的关联。由西北工业大学出版社出版，ISBN 978-7-5612-9233-4。",
+   "cover": "result-32-00.jpg",
+   "captionDetail": "相关研究示意 · 基于多特征融合的异构数据协同感知",
+   "related": [
+    "3d32061ec4ed"
+   ]
   },
   {
    "year": 2023,
@@ -768,7 +822,13 @@ const catalog = {
     "date": "2026-12-24",
     "link": "https://openalex.org/W4388929811"
    },
-   "uid": "6414d5c7d0dc"
+   "uid": "6414d5c7d0dc",
+   "detail": "研究以 YOLOv5s 为基础，探索在限制模型计算开销的同时保留船舶识别能力的方法。相关研究场景包括内河小目标、密集船舶和相互遮挡。",
+   "cover": "result-29-01.png",
+   "captionDetail": "相关研究示意 · 面向内河复杂场景的多任务船舶目标检测",
+   "related": [
+    "dc687e44f565"
+   ]
   },
   {
    "year": 2023,
@@ -784,7 +844,13 @@ const catalog = {
    ],
    "key": "https://doi.org/10.3963/j.issn.2095-3844.2023.04.034",
    "publisher": "",
-   "uid": "5b7c5055545f"
+   "uid": "5b7c5055545f",
+   "detail": "论文研究如何使用改进粒子群优化算法（IPSO）对极限学习机（ELM）进行优化，依据内河船舶历史运动数据预测后续轨迹。",
+   "cover": "tracks.png",
+   "captionDetail": "相关研究示意 · 融合多元要素的船舶轨迹智能预测",
+   "related": [
+    "97b5830c315d"
+   ]
   },
   {
    "year": 2023,
@@ -799,7 +865,13 @@ const catalog = {
    ],
    "key": "桥区水域船舶追越与偏离的非安全行为识别",
    "publisher": "",
-   "uid": "be950d33fcab"
+   "uid": "be950d33fcab",
+   "detail": "研究面向桥区水域的追越与偏离行为。追越涉及多艘船舶相对位置的变化，偏离则要对照通常通航路径分析单船航迹。",
+   "cover": "result-17-01.png",
+   "captionDetail": "相关研究示意 · 船舶行为建模与异常行为检测",
+   "related": [
+    "b65292e75e68"
+   ]
   },
   {
    "year": 2023,
@@ -836,7 +908,13 @@ const catalog = {
     "date": "2026-12-24",
     "link": "https://openalex.org/W4303712284"
    },
-   "uid": "782ead4d3e66"
+   "uid": "782ead4d3e66",
+   "detail": "论文采用遗传算法与蚁群算法组成的混合优化方法研究 BP 神经网络航迹预测。研究关注模型参数选择如何影响对船舶后续位置的估计。",
+   "cover": "tracks.png",
+   "captionDetail": "相关研究示意 · 融合多元要素的船舶轨迹智能预测",
+   "related": [
+    "97b5830c315d"
+   ]
   },
   {
    "year": 2022,
@@ -857,7 +935,13 @@ const catalog = {
     "date": "2026-12-24",
     "link": "https://openalex.org/W4292567342"
    },
-   "uid": "70823a1a6684"
+   "uid": "70823a1a6684",
+   "detail": "研究将双目立体视觉用于船舶识别和深度估计。在图像中识别船舶后，利用两个视角之间的对应关系估计距离，为描述船舶空间位置提供补充信息。",
+   "cover": "detection.png",
+   "captionDetail": "相关研究示意 · 面向内河复杂场景的多任务船舶目标检测",
+   "related": [
+    "dc687e44f565"
+   ]
   },
   {
    "year": 2022,
@@ -878,7 +962,13 @@ const catalog = {
     "date": "2026-12-24",
     "link": "https://openalex.org/W4224226435"
    },
-   "uid": "2f4c74584eea"
+   "uid": "2f4c74584eea",
+   "detail": "研究利用长短期记忆网络处理内河船舶的历史运动序列，并通过遗传算法优化网络参数，用于预测后续船位变化。",
+   "cover": "tracks.png",
+   "captionDetail": "相关研究示意 · 融合多元要素的船舶轨迹智能预测",
+   "related": [
+    "97b5830c315d"
+   ]
   },
   {
    "year": 2022,
@@ -1561,7 +1651,13 @@ const catalog = {
    ],
    "number": "US11948344B2",
    "official": "",
-   "uid": "9818a99e3080"
+   "uid": "9818a99e3080",
+   "detail": "该美国专利以智慧海事中的内河船舶为对象，将船舶识别和深度估计结合起来，覆盖方法、系统、介质、设备及终端。识别结果说明画面中船舶的位置，深度估计补充相机与船舶间的空间距离信息。",
+   "cover": "detection.png",
+   "captionDetail": "相关研究 · 面向内河复杂场景的多任务船舶目标检测",
+   "related": [
+    "dc687e44f565"
+   ]
   },
   {
    "no": "ZL202210810325.0",
@@ -1576,7 +1672,13 @@ const catalog = {
    ],
    "number": "CN115147723B",
    "official": "",
-   "uid": "c6a262ad818b"
+   "uid": "c6a262ad818b",
+   "detail": "该发明关注内河视频中船舶目标的识别与测距。识别过程定位船舶，距离信息则用于描述目标与观测位置的空间关系。",
+   "cover": "result-29-02.png",
+   "captionDetail": "相关研究 · 面向内河复杂场景的多任务船舶目标检测",
+   "related": [
+    "dc687e44f565"
+   ]
   },
   {
    "no": "ZL202310579942.9",
@@ -1591,7 +1693,13 @@ const catalog = {
    ],
    "number": "CN116596792B",
    "official": "",
-   "uid": "cf84f5872ee6"
+   "uid": "cf84f5872ee6",
+   "detail": "内河雾天画面中，船舶轮廓与岸线容易被雾气掩盖。该专利面向智能船舶的雾天场景恢复，配套研究采用混合空洞卷积和注意力机制提取细节，并对比真实水域和模拟雾天场景的恢复效果。",
+   "cover": "result-25-02.jpeg",
+   "captionDetail": "相关研究 · 复杂环境下的船舶视觉感知与图像增强",
+   "related": [
+    "519f1d0673f2"
+   ]
   },
   {
    "no": "ZL202211500858.5",
@@ -1605,7 +1713,13 @@ const catalog = {
    ],
    "number": "CN116150951B",
    "official": "",
-   "uid": "95e55dfd1092"
+   "uid": "95e55dfd1092",
+   "detail": "该发明面向桥区水域的船桥主动避碰系统验证，通过构建可供验证的场景，考察船舶驶近桥梁时的风险辨识和主动避碰功能。",
+   "cover": "simulator.jpeg",
+   "captionDetail": "相关研究 · 基于多特征融合的异构数据协同感知",
+   "related": [
+    "3d32061ec4ed"
+   ]
   },
   {
    "no": "ZL202223117745.5",
@@ -1634,7 +1748,13 @@ const catalog = {
    ],
    "number": "CN120198861B",
    "official": "",
-   "uid": "74b6734cfb12"
+   "uid": "74b6734cfb12",
+   "detail": "将 AIS 船位投影到相机画面后，视频中的目标与 AIS 记录可以在同一坐标系内比较。相关研究利用 KD 树执行最近邻查询，并根据距离阈值筛选有效匹配，为船舶防撞预警提供关联后的观测信息。",
+   "cover": "result-31-00.jpeg",
+   "captionDetail": "相关研究 · 基于多特征融合的异构数据协同感知",
+   "related": [
+    "3d32061ec4ed"
+   ]
   },
   {
    "no": "ZL202010985341.4",

@@ -26,7 +26,6 @@ figcaption{position:absolute;bottom:0;width:100%;display:flex;gap:8px;align-item
 .controls{display:flex;align-items:center;gap:8px;font:14px Arial;white-space:nowrap}
 .controls button{font:28px/1 Arial;width:32px;height:36px}
 .controls button:hover{background:#ffffff25}
-#rotate{font:14px/1 "Microsoft YaHei",sans-serif;width:36px}
 .controls button:focus-visible{outline:2px solid white}
 h2{position:relative;font-size:24px;line-height:1.45;letter-spacing:.07em;color:var(--blue);border-bottom:1px solid #bacfe0;padding-bottom:10px;margin-bottom:18px}
 h2:after{content:"";position:absolute;bottom:-1px;left:0;background:#0864a9;height:3px;width:4.2em}
@@ -188,3 +187,56 @@ a.result-title:hover,a.result-title:focus-visible,.result-more:hover{text-decora
 .result-foot{display:flex;justify-content:space-between;gap:30px;margin-top:40px;border-top:1px solid #c6daed;padding-top:20px;font-size:15px}
 .result-foot>a{white-space:nowrap}
 @media(max-width:700px){.result-body{padding:18px 0}.result-body dl{grid-template-columns:5em minmax(0,1fr);padding:12px;font-size:15px}.result-foot{display:grid;gap:12px}}
+
+.home-results{margin-top:36px}.home-results h2 a{float:right;margin-top:9px;font-size:15px;color:#075997;font-weight:400}
+.spotlights,.result-cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
+.showcase-link{display:block;height:100%;color:#093764;overflow-wrap:anywhere}
+.showcase-link:hover h3,.showcase-link:focus-visible h3{color:#0364a8;text-decoration:underline;text-underline-offset:4px}
+.illustration{aspect-ratio:1.75;background:#f2f6fa;overflow:hidden;border:1px solid #dee7ee}
+.illustration img{width:100%;height:100%;object-fit:cover;display:block}
+.spotlights h3{font-size:16px;margin-top:10px}
+.result-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 30px}
+.result-tabs button{font-size:16px;color:#174878;border:1px solid #bcd3ec;border-radius:3px;padding:9px 17px}
+.result-tabs [aria-pressed=true]{background:#064785;border-color:#064785;color:white}
+.result-cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 26px}
+.result-cards .showcase-link{display:flex;flex-direction:column;border-bottom:1px solid #bfd5e8}
+.result-cards .illustration{aspect-ratio:1.62}.result-cards .illustration img{object-fit:contain;background:white}
+.result-cards .blurb{display:flex;flex-direction:column;flex:1;padding:16px 0}
+.blurb span{color:#46698b;font-size:14px}.blurb p{font-size:15px;line-height:1.85;color:#435e76;margin:8px 0 14px}
+.blurb .read-entry{font-size:15px;color:#00599d;margin-top:auto}
+.application .showcase-link{display:flex;align-items:center;gap:24px}
+.application .illustration{width:140px;flex:none}
+.result-body>h3{font-size:20px;margin:30px 0 10px;border-left:4px solid #0873af;padding-left:12px;color:#06457d}
+.study-image{display:grid;justify-items:center;gap:10px;padding:0;max-width:100%;width:100%;background:white;color:#4a6581;font:15px/1.65 "Microsoft YaHei",sans-serif;cursor:zoom-in;margin:24px auto}
+.study-image img{width:auto;height:auto;max-width:100%;max-height:510px;object-fit:contain;margin:auto}
+.study-image span:after{content:'　放大查看';color:#09629b;white-space:nowrap}
+.study-gallery{display:grid;gap:25px 22px;grid-template-columns:repeat(2,minmax(0,1fr));margin:24px 0}
+.study-gallery .study-image{margin:0;grid-template-rows:260px auto;min-width:0}
+.study-gallery img{max-height:260px}
+.study-gallery .study-image:last-child:nth-child(odd){grid-column:1/-1}
+.study-image:hover img{outline:1px solid #8bb6d8}
+.study-image img.turn{width:min(65vw,480px);aspect-ratio:1;transform:rotate(90deg);height:auto}
+.references{display:grid;margin-top:15px}
+.references a{border-bottom:1px solid #dce8f3;padding:12px 0;display:grid;grid-template-columns:6em 1fr;line-height:1.6}
+.references span{color:#486a87;font-size:15px}.references a:hover{text-decoration:underline}
+body.viewing{overflow:hidden}.zoom-view{border:0;color:white;background:#071f35;width:min(96vw,1700px);padding:0;max-height:96dvh;max-width:96vw;margin:auto}
+.zoom-view::backdrop{background:#01101dd9}.zoom-tools{display:flex;align-items:center;justify-content:center;gap:18px;height:52px}
+.zoom-tools button{color:white;min-width:40px;font-size:30px}.zoom-tools .close{position:absolute;right:16px;font-size:16px}
+.zoom-tools button:hover{background:#224765}
+.zoom-stage{height:calc(93dvh - 122px);display:grid;overflow:auto;background:#fff}
+.zoom-stage img{display:block;margin:auto;max-width:100%;max-height:calc(93dvh - 122px);cursor:zoom-in}
+.zoom-stage img.full-size{max-width:none;max-height:none;cursor:zoom-out}
+.zoom-stage .turn{transform:rotate(90deg);width:min(80vw,68dvh);height:min(80vw,68dvh);object-fit:contain}
+.zoom-view p{color:white;padding:12px 20px;text-align:center;line-height:1.6;font-size:15px}
+@media(max-width:960px){.result-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.spotlights{grid-template-columns:repeat(3,minmax(0,1fr))}nav :is(button,a){font-size:14px;letter-spacing:0}}
+@media(max-width:700px){
+nav.wrap{grid-template-columns:repeat(3,1fr)}
+.spotlights{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 12px}
+.spotlights h3{font-size:15px}.home-results h2 small{font-size:12px;margin-left:6px}
+.result-cards,.study-gallery{grid-template-columns:minmax(0,1fr)}
+.result-cards{gap:25px}.application .illustration{width:95px}.application .showcase-link{gap:12px}.application h3{font-size:16px}
+.result-tabs{gap:5px}.result-tabs button{font-size:14px;padding:7px}
+.study-gallery .study-image{grid-template-rows:auto auto}
+.study-image span{font-size:14px;white-space:normal}.study-gallery img{max-height:340px}
+.references a{display:block}.references span{display:block;margin-bottom:6px}
+}
